@@ -2,7 +2,7 @@
 
 ## Install `vt`
 
-launch `git bash` because we want to use `vi`.
+launch `git bash` because we want to use terminal.
 
 ```
 cd C:\docker
