@@ -4,7 +4,7 @@
 
 launch `git bash` because we want to use terminal.
 
-```
+```bash
 cd C:\docker
 git clone git@github.com:narwassco/vt.git
 cd vt
@@ -37,5 +37,23 @@ Check the condition of Github Action from [here](https://github.com/narwassco/ma
 ## Check the website
 
 Access to [https://narok.water-gis.com](https://narok.water-gis.com) to check everything working well. You can open developer mode of chrome (press `F12`) to make sure tile's url was changed from `vt-map` to `vt`.
+
+## Delete unnecessary repository and Docker Image
+
+We can delete unnecessary repository and docker image in order to save disk space on your computer.
+
+launch `git bash`.
+
+```bash
+cd C:\docker
+ll
+rm -rf postgis2geojson
+rm -rf vt-map
+docker image ls
+# check ID of docker image for vt-map and postgis2geojson which we installed before
+docker image rm {image ID}. # repeat this until we delete all.
+```
+
+new `vt` tool doesn't also require `Nodejs`. We can uninstall `Nodejs` from Windows.
 
 DONE!! 
